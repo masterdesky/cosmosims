@@ -46,7 +46,8 @@ then
     source ${GV_BUILD}/autogen.sh
   fi
   ./configure --prefix=${INSTALLDIR}/GADGETViewer-${GV_VER} \
-              CFLAGS='-g -O3 -Wall -std=c17' \
+              --with-hdf5=${HDF5_INSTALL} \
+              CFLAGS='-g -O3 -Wall' \
               FCFLAGS='-fallow-argument-mismatch' \
               |& tee >(ts "[%x %X]" > ${GV_BUILD}/c.log)
   make -j${N_CPUS} |& tee >(ts "[%x %X]" > ${GV_BUILD}/m.log)

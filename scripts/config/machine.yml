@@ -18,4 +18,4 @@ COMPUTER    : home
 N_CPUS      : 8
 N_GPUS      : 1
 MEMMAX      : 512                     # Maximal memory used by software in Gb
-CUDA_VISIBLE_DEVICES : 0,1,2          # Indexes of GPUs to be used. Leave empty to use all GPUs.
+CUDA_VISIBLE_DEVICES : 0              # Indexes of GPUs to be used. Leave empty to use all GPUs.
